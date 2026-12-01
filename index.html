@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Bhutanese Daily News - An accessible Bhutanese local news reader">
+
+    <title>Druk Daily | Accessible Bhutan News</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Open+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Accessibility Skip Link -->
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+
+    <!-- ================= ACCESSIBILITY TOOLBAR ================= -->
+
+    <div class="accessibility-bar">
+
+        <div class="accessibility-inner">
+
+            <span class="accessibility-title">
+                Accessibility:
+            </span>
+
+            <button id="decreaseFont" aria-label="Decrease text size">
+                A-
+            </button>
+
+            <button id="increaseFont" aria-label="Increase text size">
+                A+
+            </button>
+
+            <button id="increaseSpacing" aria-label="Increase line spacing">
+                Line Spacing
+            </button>
+
+            <button id="contrastBtn" aria-label="Toggle high contrast mode">
+                High Contrast
+            </button>
+
+            <button id="readBtn" aria-label="Read article aloud">
+                🔊 Read Aloud
+            </button>
+
+            <button id="stopRead" aria-label="Stop reading">
+                Stop
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="site-header">
+
+        <div class="header-top">
+
+            <div class="date">
+                Saturday, 28 November 2026
+            </div>
+
+            <div class="location">
+                🇧🇹 Thimphu, Bhutan
+            </div>
+
+        </div>
+
+
+        <div class="brand-area">
+
+            <div class="logo-area">
+
+                <div class="logo-symbol">
+                    ✦
+                </div>
+
+                <div>
+                    <h1>Bhutanese Daily News</h1>
+
+                    <p>
+                        News from Bhutan, for Bhutan
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="header-search">
+
+                <label for="searchInput" class="sr-only">
+                    Search news
+                </label>
+
+                <input type="search" id="searchInput" placeholder="Search news..." aria-label="Search news">
+
+                <button id="searchBtn">
+                    Search
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= NAVIGATION ================= -->
+
+        <nav class="main-nav" aria-label="Main navigation">
+
+            <a href="#" class="active">
+                Home
+            </a>
+
+            <a href="#national">
+                National
+            </a>
+
+            <a href="#local">
+                Local
+            </a>
+
+            <a href="#business">
+                Business
+            </a>
+
+            <a href="#environment">
+                Environment
+            </a>
+
+            <a href="#culture">
+                Culture
+            </a>
+
+            <a href="#sports">
+                Sports
+            </a>
+
+            <a href="#opinion">
+                Opinion
+            </a>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- ================= BREAKING NEWS ================= -->
+
+    <div class="breaking-news">
+
+        <div class="breaking-label">
+            LATEST
+        </div>
+
+        <div class="breaking-text">
+            Bhutan continues its focus on sustainable development,
+            digital services and community wellbeing.
+        </div>
+
+    </div>
+
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main id="main-content" class="container">
+
+
+        <!-- ================= HERO SECTION ================= -->
+
+        <section class="hero-section">
+
+            <article class="main-story">
+
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/The%20main%20street,%20Norzin%20Lam,%20Thimphu.jpg"
+                    alt="Main street of Norzin Lam in Thimphu, Bhutan">
+
+                <div class="story-content">
+
+                    <span class="category">
+                        NATIONAL
+                    </span>
+
+                    <h2>
+                        Thimphu continues to grow while preserving
+                        Bhutanese identity
+                    </h2>
+
+                    <p class="story-summary">
+
+                        The capital continues to develop as communities,
+                        businesses and public services adapt to the changing
+                        needs of Bhutanese citizens.
+
+                    </p>
+
+                    <p class="story-meta">
+                        By Druk Daily News Desk · 2 hours ago
+                    </p>
+
+                    <button class="read-story">
+                        Read Full Story
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- SIDE STORIES -->
+
+            <aside class="side-stories" aria-label="Top stories">
+
+                <article class="small-story">
+
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Punakha%20Dzong.jpg"
+                        alt="Punakha Dzong in Bhutan">
+
+                    <div>
+
+                        <span class="category">
+                            CULTURE
+                        </span>
+
+                        <h3>
+                            Punakha remains a centre of Bhutanese heritage
+                        </h3>
+
+                        <p>
+                            Local heritage continues to attract visitors
+                            and communities.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="small-story">
+
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Market%20place%20in%20Thimpu.jpg"
+                        alt="Market place in Thimphu, Bhutan">
+
+                    <div>
+
+                        <span class="category">
+                            LOCAL
+                        </span>
+
+                        <h3>
+                            Local markets remain important to communities
+                        </h3>
+
+                        <p>
+                            Vendors and shoppers continue to support
+                            Bhutanese local businesses.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </aside>
+
+        </section>
+
+
+
+        <!-- ================= NEWS GRID ================= -->
+
+        <section class="news-area">
+
+            <div class="section-heading">
+
+                <h2>
+                    Latest News
+                </h2>
+
+                <div class="heading-line"></div>
+
+            </div>
+
+
+            <div class="news-grid">
+
+
+                <!-- CARD 1 -->
+
+                <article class="news-card" data-category="national">
+
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Snowfall%20at%20Thimphu.jpg"
+                        alt="Snowfall in Thimphu">
+
+                    <div class="card-content">
+
+                        <span class="category">
+                            NATIONAL
+                        </span>
+
+                        <h3>
+                            Winter brings changing conditions across Bhutan
+                        </h3>
+
+                        <p>
+                            Communities prepare for colder weather while
+                            continuing everyday activities across the country.
+                        </p>
+
+                        <span class="time">
+                            3 hours ago
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- CARD 2 -->
+
+                <article class="news-card" data-category="business">
+
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Thimphu%20(49691328386).jpg"
+                        alt="View of Thimphu city">
+
+                    <div class="card-content">
+
+                        <span class="category">
+                            BUSINESS
+                        </span>
+
+                        <h3>
+                            Small businesses adapt to changing customer needs
+                        </h3>
+
+                        <p>
+                            Entrepreneurs across Bhutan are exploring new
+                            ways to provide services to local communities.
+                        </p>
+
+                        <span class="time">
+                            4 hours ago
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- CARD 3 -->
+
+                <article class="news-card" data-category="culture">
+
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Punakha%20Dzong%20In%20Spring%20cropped.jpg"
+                        alt="Punakha Dzong surrounded by the Bhutanese landscape">
+
+                    <div class="card-content">
+
+                        <span class="category">
+                            CULTURE
+                        </span>
+
+                        <h3>
+                            Preserving Bhutan's traditional architecture
+                        </h3>
+
+                        <p>
+                            Traditional buildings continue to play an important
+                            role in Bhutan's cultural landscape.
+                        </p>
+
+                        <span class="time">
+                            5 hours ago
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- CARD 4 -->
+
+                <article class="news-card" data-category="environment">
+
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Thimphu%20-%20Zori%20Chusum%20Institut%20f%C3%BCr%20trationelle%20Kunst.JPG"
+                        alt="Traditional arts and crafts setting in Thimphu">
+
+                    <div class="card-content">
+
+                        <span class="category">
+                            ENVIRONMENT
+                        </span>
+
+                        <h3>
+                            Communities continue efforts toward a greener Bhutan
+                        </h3>
+
+                        <p>
+                            Environmental awareness remains an important part
+                            of sustainable development.
+                        </p>
+
+                        <span class="time">
+                            6 hours ago
+                        </span>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= LOCAL NEWS ================= -->
+
+        <section id="local" class="local-section">
+
+            <div class="section-heading">
+
+                <h2>
+                    Bhutan Around Us
+                </h2>
+
+                <div class="heading-line"></div>
+
+            </div>
+
+
+            <div class="local-grid">
+
+                <article class="local-item">
+
+                    <span class="location-label">
+                        THIMPHU
+                    </span>
+
+                    <h3>
+                        City services and public spaces
+                    </h3>
+
+                    <p>
+                        Updates from Bhutan's capital and surrounding
+                        communities.
+                    </p>
+
+                </article>
+
+
+                <article class="local-item">
+
+                    <span class="location-label">
+                        PARO
+                    </span>
+
+                    <h3>
+                        Community and tourism activities
+                    </h3>
+
+                    <p>
+                        Stories from communities in western Bhutan.
+                    </p>
+
+                </article>
+
+
+                <article class="local-item">
+
+                    <span class="location-label">
+                        PHUNTSHOLING
+                    </span>
+
+                    <h3>
+                        Business and border-town developments
+                    </h3>
+
+                    <p>
+                        Local stories from Bhutan's southern commercial hub.
+                    </p>
+
+                </article>
+
+
+                <article class="local-item">
+
+                    <span class="location-label">
+                        PUNAKHA
+                    </span>
+
+                    <h3>
+                        Heritage, agriculture and community
+                    </h3>
+
+                    <p>
+                        News and stories from central Bhutan.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= ACCESSIBLE READING FEATURE ================= -->
+
+        <section class="accessibility-feature">
+
+            <div>
+
+                <span class="category">
+                    ACCESSIBLE READING
+                </span>
+
+                <h2>
+                    News should be easy for everyone to read.
+                </h2>
+
+                <p>
+                    Adjust text size, spacing and contrast according to
+                    your reading needs. Use the Read Aloud feature if
+                    listening is easier than reading.
+                </p>
+
+            </div>
+
+
+            <div class="feature-box">
+
+                <button onclick="increaseTextSize()">
+                    Increase Text
+                </button>
+
+                <button onclick="decreaseTextSize()">
+                    Decrease Text
+                </button>
+
+                <button onclick="toggleContrast()">
+                    High Contrast
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= OPINION ================= -->
+
+        <section id="opinion" class="opinion-section">
+
+            <div class="section-heading">
+
+                <h2>
+                    Opinion
+                </h2>
+
+                <div class="heading-line"></div>
+
+            </div>
+
+            <article class="opinion-card">
+
+                <div class="opinion-mark">
+                    “
+                </div>
+
+                <div>
+
+                    <h3>
+                        Keeping Bhutanese communities connected
+                    </h3>
+
+                    <p>
+                        Digital news can help communities stay informed
+                        while making important information accessible to
+                        people of different ages and abilities.
+                    </p>
+
+                    <span>
+                        Editorial Desk
+                    </span>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+
+    </main>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <div>
+
+                <h2>
+                    DRUK DAILY
+                </h2>
+
+                <p>
+                    Accessible local news from Bhutan.
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <h3>
+                    Sections
+                </h3>
+
+                <a href="#national">
+                    National
+                </a>
+
+                <a href="#local">
+                    Local
+                </a>
+
+                <a href="#business">
+                    Business
+                </a>
+
+                <a href="#culture">
+                    Culture
+                </a>
+
+            </div>
+
+
+            <div>
+
+                <h3>
+                    Accessibility
+                </h3>
+
+                <p>
+                    Large text
+                </p>
+
+                <p>
+                    High contrast
+                </p>
+
+                <p>
+                    Read aloud
+                </p>
+
+                <p>
+                    Keyboard navigation
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+
+            © 2026 Druk Daily · Bhutan
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
